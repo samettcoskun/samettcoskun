@@ -13,4 +13,4 @@ I learned **Python** and **C++** in my first year, and I'm currently focusing on
 
 **Contact**
 - Email: [sametcoskun2405@gmail.com](mailto:sametcoskun2405@gmail.com)
-- LinkedIn: [Samet Coşkun](https://www.linkedin.com/in/samet-co%C5%9Fkun-a98133419/)
+- LinkedIn: [Samet Coşkun](https://www.linkedin.com/in/samet-coskun-dev/)
