@@ -1,11 +1,16 @@
-### Merhaba, ben Samet
+### Hi, I'm Samet
 
-Bilgisayar Mühendisliği 2. sınıf öğrencisiyim. 
+Computer Engineering sophomore exploring cybersecurity and backend systems.
 
-Okuldaki ilk yılımda **Python** ve **C++** ile algoritma ve programlama temellerini öğrendim. Bu dönem **Java** ve Nesne Yönelimli Programlama (OOP) üzerine çalışıyorum. Derslerin yanında öğrendiğim dilleri sadece konsol uygulamalarında bırakmamak için veritabanı (SQL) ve arka uç (Backend) geliştirme konularını öğrenip küçük projeler üretmeye başladım.
+I learned **Python** and **C++** in my first year, and I'm currently focusing on **Java (OOP)** alongside web security fundamentals (HTTP, TLS/SSL, OWASP) and building practical security tools.
 
-**Şu an kullandığım ve öğrendiğim araçlar:**
-- **Diller:** Python, Java, C++, SQL
-- **Çalıştığım Konular:** OOP (Nesne Yönelimli Programlama), Veri Yapıları, REST API (FastAPI & Spring Boot), Git
+**Featured Project**
+- [web-sec-audit](https://github.com/samettcoskun/web-sec-audit) - Zero-dependency Python CLI tool for auditing HTTP security headers, cookie flags, and TLS certificates against OWASP guidelines.
 
-**İletişim:** [sametcoskun2405@gmail.com](mailto:sametcoskun2405@gmail.com)
+**Tech & Focus**
+- **Languages:** Python, Java, C++
+- **Currently Learning:** Web & Application Security (OWASP, TLS, HTTP), OOP, Data Structures, Git
+
+**Contact**
+- Email: [sametcoskun2405@gmail.com](mailto:sametcoskun2405@gmail.com)
+- LinkedIn: [Samet Coşkun](https://www.linkedin.com/in/samet-co%C5%9Fkun-a98133419/)
